@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sell or Rent Your Property | UrbanKey</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+
+    <a class="brand" href="index.html">
+      <span class="brand-mark">U</span>
+      <span>UrbanKey<small>PROPERTIES</small></span>
+    </a>
+
+    <input class="menu-toggle" type="checkbox" id="menu-toggle">
+    <label class="menu-button" for="menu-toggle">☰</label>
+
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="properties.html">Properties</a>
+      <a class="active" href="sell-property.html">Sell / Rent</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <a class="nav-cta" href="sell-property.html">List Your Property ↗</a>
+
+  </div>
+</header>
+
+<main>
+
+  <!-- PAGE BANNER -->
+  <section class="page-banner">
+    <div class="container">
+      <span class="eyebrow">For property owners</span>
+      <h1>Put your property in the spotlight.</h1>
+      <p>Thinking of selling or renting? Tell us about your property and start an enquiry.</p>
+    </div>
+  </section>
+
+  <!-- HOW LISTING WORKS -->
+  <section class="section">
+
+    <div class="container">
+
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">Simple steps</span>
+          <h2>How listing works</h2>
+          <p>A clear process helps you share the right details from the start.</p>
+        </div>
+      </div>
+
+      <div class="steps">
+
+        <div class="step">
+          <b>STEP 01</b>
+          <h3>Share property details</h3>
+          <p>Tell us the property type, location, size and whether you want to sell or rent.</p>
+        </div>
+
+        <div class="step">
+          <b>STEP 02</b>
+          <h3>Discuss your requirements</h3>
+          <p>Connect with the property team to share expectations, availability and documents.</p>
+        </div>
+
+        <div class="step">
+          <b>STEP 03</b>
+          <h3>Connect with interested people</h3>
+          <p>Review enquiries and arrange suitable property visits and conversations.</p>
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+
+  <!-- PROPERTY OWNER INTRODUCTION -->
+  <section class="section section-soft">
+
+    <div class="container content-two">
+
+      <div>
+        <span class="eyebrow">List with confidence</span>
+
+        <h2>Your property deserves the right audience.</h2>
+
+        <p>
+          Every property has a story. Share accurate information and
+          clear photographs so prospective buyers or tenants can
+          understand the space before arranging a visit.
+        </p>
+
+        <p>
+          Use the form to send an initial enquiry. This static demo
+          does not store submissions; connect it to your backend
+          when the design is approved.
+        </p>
+      </div>
+
+      <img
+        src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85"
+        alt="Bright modern home interior"
+      >
+
+    </div>
+
+  </section>
+
+  <!-- PROPERTY ENQUIRY FORM -->
+  <section class="section">
+
+    <div class="container" style="max-width:850px">
+
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">Property owner enquiry</span>
+          <h2>Tell us about your property</h2>
+          <p>Fields marked with * are required.</p>
+        </div>
+      </div>
+
+      <form class="form-card" action="#" method="post">
+
+        <div class="form-grid">
+
+          <div class="field">
+            <label for="owner-name">Your name *</label>
+            <input id="owner-name" name="name" required placeholder="Full name">
+          </div>
+
+          <div class="field">
+            <label for="owner-phone">Phone number *</label>
+            <input id="owner-phone" name="phone" type="tel" required placeholder="Mobile number">
+          </div>
+
+          <div class="field">
+            <label for="owner-email">Email</label>
+            <input id="owner-email" name="email" type="email" placeholder="Email address">
+          </div>
+
+          <div class="field">
+            <label for="listing-purpose">I want to *</label>
+            <select id="listing-purpose" name="purpose" required>
+              <option value="">Select one</option>
+              <option>Sell my property</option>
+              <option>Rent out my property</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="owner-type">Property type *</label>
+            <select id="owner-type" name="property_type" required>
+              <option value="">Choose property type</option>
+              <option>Apartment</option>
+              <option>Independent house</option>
+              <option>Villa</option>
+              <option>Plot / Land</option>
+              <option>Commercial property</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="owner-location">Property location *</label>
+            <input id="owner-location" name="location" required placeholder="Area, city">
+          </div>
+
+          <div class="field">
+            <label for="owner-price">Expected price / rent</label>
+            <input id="owner-price" name="price" placeholder="e.g. ₹75 lakh or ₹25,000/month">
+          </div>
+
+          <div class="field">
+            <label for="owner-size">Property size</label>
+            <input id="owner-size" name="size" placeholder="e.g. 1,500 sq. ft.">
+          </div>
+
+          <div class="field full">
+            <label for="owner-details">Additional details</label>
+            <textarea id="owner-details" name="details" placeholder="Tell us about the property, bedrooms, furnishing, availability, etc."></textarea>
+          </div>
+
+          <div class="full">
+            <button class="btn" type="submit">Submit Property Enquiry ↗</button>
+            <p class="form-note">
+              Demo only: this form needs backend integration to submit and store information.
+            </p>
+          </div>
+
+        </div>
+
+      </form>
+
+    </div>
+
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <div>
+        <a class="brand footer-brand" href="index.html">
+          <span class="brand-mark">U</span>
+          <span>UrbanKey<small>PROPERTIES</small></span>
+        </a>
+        <p class="footer-about">A sample real-estate website concept for property owners and seekers.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>EXPLORE</h3>
+        <a href="properties.html">Properties</a>
+        <a href="index.html">Home</a>
+      </div>
+
+      <div class="footer-col">
+        <h3>COMPANY</h3>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <div class="footer-col">
+        <h3>GET IN TOUCH</h3>
+        <p>hello@example.com</p>
+        <p>+91 XXXXX XXXXX</p>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 UrbanKey Properties. Demo content.</span>
+      <span>Privacy · Terms</span>
+    </div>
+
+  </div>
+</footer>
+
+</body>
+</html>
